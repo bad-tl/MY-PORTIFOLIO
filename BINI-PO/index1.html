@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Biniye | Front-End Developer Portfolio</title>
+    <link rel="stylesheet" href="/BINI-PO/style1.css">
+    <!-- EmailJS Library -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Biniye<span>.</span></h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Photos -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <!-- Left side - Large rounded rectangle photo -->
+            <div class="hero-photo-large">
+                <img src="/BINI-PO/images/large.jpg" alt="Biniye" id="large-photo">
+            </div>
+            
+            <!-- Center content with small circular photo -->
+            <div class="hero-content">
+                <div class="hero-photo-small">
+                    <img src="/BINI-PO/images//small.jpg" alt="Biniye Avatar" id="small-photo">
+                </div>
+                <h1>Hello, I'm <span>Biniye</span></h1>
+                <h3 id="typing-text"></h3>
+                <p>Passionate Front-End Developer & Computer Science student at Arsi University.<br>Building modern, responsive, and user-friendly web experiences.</p>
+                <a href="#contact" class="btn">Hire Me →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a passionate Front-End Developer and leader of ARU TECH-Based Club at Arsi University. With a CGPA of 3.85 and an A+ in Web Development, I combine academic excellence with practical skills.</p>
+                    <p>I love building responsive websites, working in teams, and continuously learning new technologies. My goal is to create international-level systems that make a difference.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">3.85</span>
+                            <span class="stat-label">CGPA</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">A+</span>
+                            <span class="stat-label">Web Dev</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Students Led</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skill-boxes">
+                <div class="skill-card">
+                    <div class="skill-icon">📄</div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section (NEW) -->
+    <section class="certificates" id="certificates">
+        <div class="container">
+            <h2>My Certificates</h2>
+            <p class="section-subtitle">Click any certificate to view or verify online</p>
+            <div class="certificates-grid">
+                
+                <!-- Certificate 1 -->
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="https://via.placeholder.com/300x200/1e293b/00d4ff?text=Web+Development+Certificate" alt="Web Development Certificate">
+                        <div class="certificate-overlay">
+                            <span>🔗 View Certificate</span>
+                        </div>
+                    </div>
+                    <h3>Web Development Bootcamp</h3>
+                    <p>Completed advanced web development course with A+ grade</p>
+                    <a href="https://www.example.com/certificate1" target="_blank" class="cert-link">Verify Certificate →</a>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="https://via.placeholder.com/300x200/1e293b/00d4ff?text=JavaScript+Certificate" alt="JavaScript Certificate">
+                        <div class="certificate-overlay">
+                            <span>🔗 View Certificate</span>
+                        </div>
+                    </div>
+                    <h3>JavaScript Essentials</h3>
+                    <p>Master modern JavaScript ES6+ and DOM manipulation</p>
+                    <a href="https://www.example.com/certificate2" target="_blank" class="cert-link">Verify Certificate →</a>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="https://via.placeholder.com/300x200/1e293b/00d4ff?text=Python+Certificate" alt="Python Certificate">
+                        <div class="certificate-overlay">
+                            <span>🔗 View Certificate</span>
+                        </div>
+                    </div>
+                    <h3>Python Programming</h3>
+                    <p>Complete Python course with practical projects</p>
+                    <a href="https://www.example.com/certificate3" target="_blank" class="cert-link">Verify Certificate →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="project-container">
+                <div class="project-card">
+                    <div class="project-icon">💼</div>
+                    <h3>Portfolio Website</h3>
+                    <p>Modern responsive personal portfolio with animations</p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JS</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🍽️</div>
+                    <h3>Restaurant Website</h3>
+                    <p>Responsive restaurant landing page with reservations</p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JS</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">☁️</div>
+                    <h3>Weather App</h3>
+                    <p>Real-time weather application using API</p>
+                    <div class="project-tech">
+                        <span>JS</span>
+                        <span>API</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with WORKING Email -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p class="section-subtitle">Let's work together on your next project</p>
+            <form id="contact-form">
+                <input type="text" id="user-name" placeholder="Your Full Name" required>
+                <input type="email" id="user-email" placeholder="Your Email Address" required>
+                <input type="text" id="user-subject" placeholder="Subject" required>
+                <textarea id="user-message" placeholder="Tell me about your project..." rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message ✉️</button>
+                <div id="form-status" class="form-status"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Biniye</h3>
+                    <p>Front-End Developer<br>Arsi University, Ethiopia</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#certificates">Certificates</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <p>📧 tolosatolesa@gmail.com</p>
+                    <p>💼 Available for freelance work</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Biniye | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/BINI-PO/script1.js"></script>
+</body>
+</html>
